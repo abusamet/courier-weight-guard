@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "courier-weight-guard"
+version = "0.1.0"
+description = "Offline courier weight-charge audit for Bangladesh F-commerce: volumetric vs packed weight, slab maths, disputable overcharges (EN/BN)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+courier-weight-guard = "courier_weight_guard.cli:main"
+
+[tool.setuptools]
+packages = ["courier_weight_guard"]
