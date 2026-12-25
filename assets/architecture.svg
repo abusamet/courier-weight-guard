@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<rect width="1200" height="360" fill="#0A1428"/>
+<text x="40" y="50" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#FFFFFF">How it works</text>
+<g font-family="Arial, sans-serif" font-size="19" fill="#0A1428" text-anchor="middle">
+<rect x="40" y="110" width="210" height="110" rx="14" fill="#36E6B4"/><text x="145" y="155">Parcels CSV</text><text x="145" y="185">packed wt + box</text>
+<rect x="310" y="110" width="210" height="110" rx="14" fill="#FFC247"/><text x="415" y="155">Chargeable kg</text><text x="415" y="185">max(packed, LxWxH/div)</text>
+<rect x="580" y="110" width="210" height="110" rx="14" fill="#36E6B4"/><text x="685" y="155">Rate-card maths</text><text x="685" y="185">base + slab steps</text>
+<rect x="850" y="110" width="310" height="110" rx="14" fill="#FFC247"/><text x="1005" y="150">Verdicts + dispute draft</text><text x="1005" y="182">EN / BN · JSON / CSV</text>
+</g>
+<g stroke="#FFFFFF" stroke-width="4"><path d="M255 165 H300"/><path d="M525 165 H570"/><path d="M795 165 H840"/></g>
+<text x="40" y="300" font-family="Arial, sans-serif" font-size="20" fill="#C9D4E8">Seller-supplied rate card only — no courier rates are hard-coded. Fully offline, stdlib only.</text>
+</svg>
