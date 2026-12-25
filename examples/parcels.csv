@@ -1,0 +1,6 @@
+consignment_id,courier,zone,sku,declared_weight_kg,packed_weight_kg,length_cm,width_cm,height_cm,billed_weight_kg,charged_taka,base_weight_kg,base_charge_taka,slab_kg,extra_per_slab_taka,volumetric_divisor,evidence_photo,ship_date,dispute_deadline
+DEMO-001,DemoCourier,outside-dhaka,TEE-BLK-M,0.4,0.45,25,20,4,2.0,220,1,120,0.5,30,5000,yes,2026-12-20,2026-12-31
+DEMO-002,DemoCourier,inside-dhaka,CUSHION-COVER,0.4,0.4,30,25,10,1.5,150,1,70,0.5,20,5000,no,2026-12-20,2026-12-31
+DEMO-003,DemoCourier,inside-dhaka,MUG-SET,0.8,0.85,20,15,12,1.0,70,1,70,0.5,20,5000,yes,2026-12-20,2026-12-31
+DEMO-004,DemoCourier,outside-dhaka,SHOE-42,0.9,0.95,32,22,13,2.0,210,1,120,0.5,30,5000,no,2026-12-01,2026-12-10
+DEMO-005,DemoCourier,inside-dhaka,TEE-WHT-L,0.4,0.42,,,,1.0,70,1,70,0.5,20,5000,no,2026-12-20,2026-12-31
